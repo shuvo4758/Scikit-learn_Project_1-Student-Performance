@@ -1,4 +1,4 @@
-# Scikit-learn_Project_1-Student-Performance
+# Scikit-learn_Project_1-Student-Performance-Predection
 # Scikit-learn Project 1 – Machine Learning Basics
 
 This repository contains a Jupyter Notebook created while practicing **machine learning fundamentals using the scikit-learn library**.  
